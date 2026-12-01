@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="InventoryAggregationService.Api/InventoryAggregationService.Api.csproj" />
+  <Project Path="InventoryAggregationService.Tests/InventoryAggregationService.Tests.csproj" />
+</Solution>
